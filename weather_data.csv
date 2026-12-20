@@ -1439,3 +1439,6 @@ DateTime,TimeOfDay,City,Temp,Humidity
 2026-12-20 10:55,Morning,Kochi,27.99,56
 2026-12-20 10:55,Morning,Bangalore,22.96,61
 2026-12-20 10:55,Morning,Mumbai,28.97,43
+2026-12-20 21:26,Night,Kochi,23.99,77
+2026-12-20 21:26,Night,Bangalore,20.02,79
+2026-12-20 21:26,Night,Mumbai,27.99,51
